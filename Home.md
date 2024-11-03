@@ -1,7 +1,3 @@
-Aqui está uma estrutura básica para a Wiki do projeto em inglês, detalhando cada exemplo e incluindo introduções para conceitos e uso de cada teorema em Data Science.
-
----
-
 ### Home Page
 
 **Welcome to the Data Science Examples in F# Wiki!**
