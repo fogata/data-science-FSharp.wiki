@@ -1,5 +1,3 @@
-### Home Page
-
 **Welcome to the Data Science Examples in F# Wiki!**
 
 This wiki provides an overview of the key concepts, theorems, and examples included in the **Data Science Examples in F#** solution. Each page covers the theory behind a specific example, its relevance to Data Science, and how it’s implemented in F#.
